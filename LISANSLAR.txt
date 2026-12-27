@@ -1,0 +1,165 @@
+﻿KULLANILAN HAZIR VARLIKLAR VE LISANSLARI
+========================================
+
+SILAH, ISABET VE SURTUNME SESLERI (gercek atis kayitlari)
+  Sonniss - GDC Game Audio Bundle 2015-2020, 2023, 2024 (telifsiz, oyunda ticari kullanim serbest;
+  ses dosyalari tek basina paket olarak yeniden dagitilamaz)   https://sonniss.com/gameaudiogdc
+  The Free Firearm Sound Library - CC0 (serbest)
+  https://opengameart.org/content/the-free-firearm-sound-library
+  Atis sesleri: her silah TEK gercek kayittan kesildi (_kaynak/araclar/ses7_yap.py). Kullanilan kayitlar:
+    M4A1 M4  |  HK416 Ak 5 (5.56)  |  G36C M4 (5.56)  |  FAMAS L110A2 (5.56)
+    AK-74 ve AK-74M AK-47  |  FN FAL FN FAL 7.62  |  Benelli M4 ve SPAS-12 SPAS-12
+    Desert Eagle Desert Eagle  |  Glock 17 Glock 17 / Glock 18  |  Walther P38 Steyr TMP (9 mm)
+    MP9 susturuculu tek atis kaydi
+    Uzaktan duyulan sesler: vadide ve 50-75 metreden alinmis atis kayitlari
+  Isabet ve surtunme sesleri: _kaynak/araclar/ses4_yap.py
+
+GERCEK ORTAM KAYITLARI - Freesound, hepsi CC0 (serbest)
+  Adres: https://freesound.org/s/<numara>/
+  142892   AK47 chambering.aif
+  160213   Kicking/Forcing/Breaking Wooden Door
+  163442   Man Dying
+  172413   FallingDown.wav
+  173126   Death sound (male)
+  207372   rubble walk rocky grit cave footsteps.wav
+  210102   Brass bullet shell casing drop onto concrete, multiple takes
+  218895   human grunts 3
+  237047   Cloth Grabbing
+  256603   Male Grunts
+  318964   Bouncing Shell Casings (Various Sizes)
+  386854   Bullet Crack.wav
+  402789   Small pistol gunshot indoors
+  413186   male_hurt9.ogg
+  441665   Breaking through a wooden door.wav
+  452609   door wood old heavy kick open good impact 1 with rattle 1 without.wav
+  456037   heavy breathing while running
+  505238   Whizzby
+  511784   walking_broken_glass.wav
+  528732   oof - qdo.wav
+  547209   Voice_AdultMale_PainGrunts_09.wav
+  558969   Fluorescent Lightbulb Break.wav
+  559975   Man dies
+  570983   180514 Heartbeat real TRP low freq loop.flac
+  643671   Various Man Dying Grunts.mp3
+  657832   backpack rustling sounds
+  674742   AK-47 Assault Rifle being unloaded and reloaded
+  674744   Browning Hi-Power handgun being cocked 5x
+  675008   AK-47 assault rifle being cocked 3x
+  686762   abandoned building ext [smoketown]
+  725397   An M16 Rifle being reloaded while empty; full sequence
+  725403   A rifle being moved around and handled w/ magazine removals
+  757363   Small flourescent light shattering
+  801839   Interrior wooden door metal handle opening and closing (multi-take)
+  803497   Pocket Pistol gunshot 2 (Outside of room)
+  812210   Kalashnikov 1 (indoor)
+  812211   Kalashnikov 2 (indoor)
+  815698   AR15 Indoors (open windows)
+  815879   Assault Rifle Reload
+  834236   Bullet casings falling
+  842731   Glock17_Slide
+  854460   A Glock handgun having its magazine removed and re-inserted // 3 takes
+  855248   Real Bullet Flyby Sound
+  878286   Wood and Metal Rubble Steps
+  882904   Abandoned Factory/Coal Processing Plant Ambience // water run-off can be heard // distant wind inside of building can be heard too
+  886465   BLLTBy_Bullet Fly By with Ricochet x 4
+
+DIGER SESLER - OpenGameArt, hepsi CC0 (serbest)
+  Adresler: https://opengameart.org/content/<ad>
+  100-cc0-metal-and-wood-sfx, 100-cc0-sfx, 100-cc0-sfx-2, 2-gun-reloads,
+  30-cc0-sfx-loops, 42-snow-and-gravel-footsteps, 50-rpg-sound-effects,
+  51-ui-sound-effects-buttons-switches-and-clicks, 75-cc0-breaking-falling-hit-sfx,
+  breathing-tired, click-ui-menu-sfx-yesnoselect, dark-ambiences,
+  different-steps-on-wood-stone-leaves-gravel-and-mud, door-open-door-close-set,
+  dripping-water-loop, fantozzis-footsteps-grasssand-stone,
+  footsteps-leather-cloth-armor, glass-break, grunts-male-death-and-pain,
+  gun-reload-lock-or-click-sound, gun-reload-sounds, handgun-reload-sound-effect,
+  heartbeat-sounds, horror-breathing, interface-sounds, male-gruntyelling-sounds,
+  scorchers-foley-sounds, wind1
+  "footsteps-leather-cloth-armor" ve "male-gruntyelling-sounds" (HaelDB) hem CC0 hem
+  OGA-BY 3.0 ile sunuluyor; burada CC0 secenegi kullanildi.
+  Yapimcilar (zorunlu degil, tesekkur icin): rubberduck, Kenney, HaelDB, qubodup,
+  StarNinjas, SpringySpringo, zer0_sol, mikeask, bart, primbal, Ogrebane, Luke.RUSTLTD,
+  scorcher24, Corsica_S / Iwan Gabovitch
+  Kovan, mermi viziltisi, bip ve parazit gibi bazi sesler bu proje icin betikle uretildi
+  (_kaynak/araclar/ses_isle.py ve ses_isle2.py).
+
+SILAH MODELLERI (BlenderKit - Royalty Free lisans: oyunda kullanilabilir, model tek basina satilamaz)
+  https://www.blenderkit.com/docs/licenses/
+  M4A1        "Modular M4 Rifle"        Jeferson Camara Portilho
+  AK-74       "Ak-47"                   Matteo Pascale
+  AK-74M      "AK-74 Game Ready PBR"    Jeferson Camara Portilho
+  FN FAL      "FN_FAL_3D_Asset"         Jeferson Camara Portilho
+  FAMAS       "Famas riffle"            Soran Mohammadi
+  Benelli M4  "Shutgun XM"              Soran Mohammadi
+  HK416       "HK416 Rifle"             Jeferson Camara Portilho
+  G36C        "HK G36 Rifle Assault"    Jeferson Camara Portilho
+  Glock 17    "Glock"                   scorpion N
+  SPAS-12     "SPAS 12"                 Ali Shahabi Vala
+  MP9         "MP9"                     Ali Shahabi Vala
+  Silah feneri "M600u scout light"      Abhay Pratap
+  Walther P38 "Service Pistol"          Poly Haven - CC0
+  Desert Eagle ve susturucu - OpenGameArt, CC0: https://opengameart.org/content/<ad>
+    desert-eagle-0, silencer
+  Oyunun dosyalarinda duran eski modeller: "Rifle m4a1" (HUY TRAN), "AKM Kalachnikov" (Nico),
+    "Fn scar-l mk2" (Jeferson Camara Portilho); OpenGameArt CC0: usp-45, red-dot-sight, Micro Uzi, G3, Benelli M1
+
+ORMAN HARITASI
+  Agac, kutuk, kaya, ot, calilar, sandik ve zemin kaplamalari: Poly Haven - CC0
+  https://polyhaven.com/license
+  Harita duzeni, siperler, kulubeler ve kuleler bu oyun icin kodla kuruldu (BodycamForest.cpp).
+
+ESYALAR VE KAPLAMALAR
+  Poly Haven (yaklasik 120 esya ve kaplama setleri) - CC0  https://polyhaven.com/license
+  Kapilarin, tek tuglalarin ve konteynerlerin modelleri bu oyun icin uretildi; boyali kapi, duvar kagidi
+  ve kar kaplamalari Poly Haven kaplamalarindan turetildi.
+  Borular, hava kanallari, tel cit, kagitlar ve elektrik direkleri bu oyun icin betikle uretildi
+
+MOLOZ YIGINLARI VE DUVAR YAZILARI
+  Bu proje icin betikle uretildi (_kaynak/araclar/bl_moloz.py, grafiti.py)
+
+ANIMASYONLAR (yurume, vurulma, olum) VE TOZ EFEKTI
+  Unreal Engine sablon icerigi - Unreal Engine EULA (yalniz Unreal projelerinde kullanilabilir)
+
+ASKER MODELLERI
+  "Artic Militay soldier character", "Navy sailor military character" ve
+  "Police officer character rigged" - PKO Studio
+  BlenderKit, Royalty Free: oyunda kullanilabilir, model tek basina satilamaz
+  https://www.blenderkit.com/docs/licenses/
+  Oyun icin yeniden pisirildi ve iskelete baglandi (_kaynak/araclar/bl_asker6.py).
+  Asker donanimi (BlenderKit, Royalty Free):
+    "Backpack" - Denys Norma  |  "Handheld Walkie Talkie" - Dope Render  |  "Flashbang" - Chpndl _
+
+ISKELET VE ONCEKI ASKER MODELLERI
+  Microsoft Rocketbox - MIT  https://github.com/microsoft/Microsoft-Rocketbox
+  Uniforma kaplamalari bu oyun icin degistirildi (_kaynak/araclar/uniforma.py).
+  Oyunu dagitirsan asagidaki metin oyunla birlikte gitmeli:
+
+----------------------------------------------------------------------
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+DIGER
+  Asphalt 02 (Rob Tuytel), Herringbone Pavement 02 / Poly Haven - CC0
+  Bazi eski ortam sesleri: Sound ile olusturuldu, oyun icin duzenlendi.
+
+Credits: AndersNielsen & ChatGPT & Claude
